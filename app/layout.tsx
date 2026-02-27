@@ -53,9 +53,8 @@ export default function RootLayout({
         <meta name="keywords" content="steakhouse, premium dining, luxury restaurant, fine dining, steak, beef, Mumbai restaurant, best steakhouse Mumbai" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#C6A46C" />
-        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-        <link rel="alternate icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/apple-icon.png" />
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
       </head>
       <body
         className={`${playfair.variable} ${montserrat.variable} ${greatVibes.variable} antialiased`}

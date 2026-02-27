@@ -7,6 +7,7 @@ import Ingredients from '@/components/Ingredients';
 import Testimonials from '@/components/Testimonials';
 import Reservation from '@/components/Reservation';
 
+// Luxury Steakhouse Homepage
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#0F0F0F]">
